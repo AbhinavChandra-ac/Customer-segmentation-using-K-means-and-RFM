@@ -7,3 +7,6 @@ M - Monetary: How much does the customer spend?
 This Online Retail II data set contains all the transactions occurring for a UK-based and registered, non-store online retail between 01/12/2009 and 09/12/2011.The company mainly sells unique all-occasion gift-ware. Many customers of the company are wholesalers.
 In this project I have segmented customers on the basis of their purchasing amount, purchasing frequency and recent purchase. 
 Provided useful insights from EDA and proposed ideas to target customers
+
+
+The link of dataset and the research paper on RFM analysis is provided in the ipynb file
